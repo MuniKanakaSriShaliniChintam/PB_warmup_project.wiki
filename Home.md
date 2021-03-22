@@ -12,8 +12,10 @@ Github link:https://github.com/MuniKanakaSriShaliniChintam/PB- <p>
                         Warm Up Project 
 ## Objective :how many news articles mention ‘united states’ at least three times in all news catgories(group by category)?
 
-Project Explanation:
+# Project Explanation:
+
  
+
 We have done our project using the google collab so we first have to connect spark to google collab we can do it by first installing the pyspark and installing the java and setting the path where it have to installed. 
  
 Creating the spark session and it is entry point of any spark application and builder method is used for it creation getorcreate() would either create the new session or get any running session.
